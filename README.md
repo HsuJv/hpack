@@ -1,4 +1,8 @@
 # hpack
+
+> [!IMPORTANT]
+> **License migration notice:** This project has adopted the [MIT + No Capture License (MITNC-1.1)](LICENSE). Previously released versions retain their original license terms.
+
 An easy hpack implement that without dynamic table and memory
 
 ## REFERENCE
